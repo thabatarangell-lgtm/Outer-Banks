@@ -1,0 +1,26 @@
+/***************CABEÇALHO******************/
+
+header { 
+    background-color: #130052;
+    padding: 20px;
+    color: #8295ff;
+}
+
+/***************CORPO******************/
+body {
+    background-color: #19171f;
+    color: rgb(255, 255, 255);
+    font-size: larger;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+}
+
+/***************BOTÕES******************/
+a {
+    background-color: rgb(106, 88, 121);
+    border-radius: 100px;
+    color: #fff;
+    text-decoration: none;
+    padding: 14px;
+    margin: 50px;
+    display: inline-block;
+}

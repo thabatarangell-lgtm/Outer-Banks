@@ -1,0 +1,40 @@
+/***************CABEÇALHO******************/
+
+header {
+    background-color: #130052;
+    padding: 20px;
+    color: #8295ff;
+}
+
+/***************CORPO******************/
+body {
+    background-color: #9c90af;
+    color: #fff;
+    text-align: center;
+    font-size: large;
+    font-family: 'Times New Roman', Times, serif;
+    background-image: url(fundo3.jpg);
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    background-size: cover;
+}
+
+/***************BOTÕES******************/
+a {
+    text-decoration: none;
+    background-color: #130052;
+    padding: 10px;
+    border-radius: 7px;
+    color: #fff;
+}
+
+/***************TÍTULOS******************/
+h1 {
+    text-align: center;
+    margin-top: 300px;
+}
+
+h3 {
+    text-align: center;
+    color: #ffffff;
+}
